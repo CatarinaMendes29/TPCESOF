@@ -1,0 +1,4 @@
+android:
+  package_name: com.example.tpc3
+ios:
+  bundle_id: com.example.tpc3
